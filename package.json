@@ -1,0 +1,34 @@
+{
+  "name": "nutrifield-agro",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Nutrifield Indian Agro Crop Nutrition, Dosing Automation, E-Commerce & Dealer CRM Platform",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5190",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5190",
+    "start": "node server/index.mjs",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "framer-motion": "^14.14.0",
+    "gsap": "^3.14.2",
+    "nodemailer": "^7.0.3",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  }
+}
