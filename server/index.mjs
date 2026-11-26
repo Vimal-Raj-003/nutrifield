@@ -17,6 +17,8 @@ if (fs.existsSync(distDir)) {
   })
 }
 
-app.listen(port, '127.0.0.1', () => {
-  console.log(`Nutrifield full-stack server running at http://127.0.0.1:${port}`)
+const host = process.env.HOST || '0.0.0.0'
+
+app.listen(port, host, () => {
+  console.log(`Nutrifield full-stack server running at http://${host}:${port}`)
 })
