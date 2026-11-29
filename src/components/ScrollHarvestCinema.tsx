@@ -33,7 +33,7 @@ export function ScrollHarvestCinema({ storyPos, onOpenPlanner }: Props) {
     <section
       id="harvest-story"
       ref={sectionRef}
-      className="relative z-10 min-h-[360vh] bg-transparent"
+      className="relative z-10 min-h-[280svh] sm:min-h-[360vh] bg-transparent"
     >
       {/* Hidden preloaded DOM images for asset checks */}
       <div className="sr-only" aria-hidden="true">
@@ -43,7 +43,7 @@ export function ScrollHarvestCinema({ storyPos, onOpenPlanner }: Props) {
       </div>
 
       {/* Transparent Sticky Foreground Overlay — Fixed Seamless Backdrop Runs Behind */}
-      <div className="sticky top-0 h-screen w-full overflow-hidden">
+      <div className="sticky top-0 h-[100svh] w-full overflow-hidden">
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
@@ -69,7 +69,7 @@ export function ScrollHarvestCinema({ storyPos, onOpenPlanner }: Props) {
                 <span className="text-[#86EFAC]">{activeFrame.appliedGrade}</span>
               </div>
 
-              <h1 className="font-serif-luxury text-5xl sm:text-6xl lg:text-[4.85rem] font-semibold tracking-tight leading-[0.98] text-white drop-shadow-[0_6px_30px_rgba(0,0,0,0.75)]">
+              <h1 className="font-serif-luxury text-[2.5rem] sm:text-6xl lg:text-[4.85rem] font-semibold tracking-tight leading-[1.0] text-white drop-shadow-[0_6px_30px_rgba(0,0,0,0.75)]">
                 {activeFrame.headline}{' '}
                 <span className="italic font-medium text-[#F5DFA8]">
                   {activeFrame.accentWord}.

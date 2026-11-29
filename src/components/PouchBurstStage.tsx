@@ -417,7 +417,7 @@ export function PouchBurstStage({ onSceneFocus, onOpenPlanner }: Props) {
                   : { scale: 1 }
           }
           transition={{ duration: 0.25 }}
-          className={`inline-flex items-center gap-3 px-5 py-3 rounded-2xl backdrop-blur-xl text-white text-xs font-bold uppercase tracking-[0.15em] cursor-pointer shadow-2xl transition-all border-2 ${
+          className={`inline-flex items-center whitespace-nowrap shrink-0 gap-2 sm:gap-3 px-3.5 sm:px-5 py-2 sm:py-3 rounded-2xl backdrop-blur-xl text-white text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] cursor-pointer shadow-2xl transition-all border-2 ${
             dragState?.overDropZone
               ? 'bg-[#16653B] border-[#86EFAC] shadow-[0_0_40px_rgba(74,222,128,0.65)]'
               : dragState

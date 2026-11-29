@@ -95,8 +95,8 @@ export function CropCinemaStrip({ onSceneFocus, onOpenPlanner }: Props) {
                 <div
                   className={`absolute inset-0 transition-opacity duration-500 ${
                     isActive
-                      ? 'bg-gradient-to-t from-[#06130C]/90 via-[#06130C]/35 to-transparent'
-                      : 'bg-gradient-to-t from-[#06130C]/85 via-[#06130C]/45 to-[#06130C]/20'
+                      ? 'bg-gradient-to-t from-[#06130C]/90 via-[#06130C]/28 to-[#06130C]/60'
+                      : 'bg-gradient-to-t from-[#06130C]/85 via-[#06130C]/35 to-[#06130C]/65'
                   }`}
                 />
 

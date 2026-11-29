@@ -34,17 +34,17 @@ export function EditorialToolsIndex({ onSceneFocus, onOpenPlanner }: Props) {
       <section
         id="partner-sanctuary"
         ref={finaleRef}
-        className="relative min-h-[72vh] flex items-end overflow-hidden bg-transparent"
+        className="relative min-h-[82svh] flex items-end overflow-hidden bg-transparent"
       >
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
             background:
-              'linear-gradient(180deg, rgba(6,16,10,0) 0%, rgba(6,16,10,0.38) 55%, rgba(6,16,10,0.82) 100%)',
+              'linear-gradient(180deg, rgba(6,16,10,0) 0%, rgba(6,16,10,0.42) 52%, rgba(6,16,10,0.86) 86%, rgba(6,16,10,0.96) 100%)',
           }}
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-10 py-14 sm:py-16">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-10 py-16 sm:py-20">
           <div className="max-w-2xl text-white space-y-5">
             <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#F5DFA8]">
               TERRITORY &amp; AGRONOMY DESK

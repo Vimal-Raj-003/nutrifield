@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { ArrowUpRightIcon } from './Icons'
 
 interface Props {
@@ -86,12 +86,12 @@ export function InsideFormulaStage({ onSceneFocus, onOpenPlanner }: Props) {
     if (!el) return
     const io = new IntersectionObserver(
       ([entry]) => {
-        inViewRef.current = entry.isIntersecting && entry.intersectionRatio > 0.3
+        inViewRef.current = entry.isIntersecting && entry.intersectionRatio > 0.5
         if (inViewRef.current) {
           onSceneFocus?.(FILM_STEPS[activeIdx].image)
         }
       },
-      { threshold: [0, 0.3, 0.55] },
+      { threshold: [0, 0.35, 0.5, 0.7] },
     )
     io.observe(el)
     return () => io.disconnect()
@@ -125,27 +125,24 @@ export function InsideFormulaStage({ onSceneFocus, onOpenPlanner }: Props) {
       {/* Clean Editorial Overlay Blended Softly Into the Single Unbroken Fixed Backdrop — ZERO Hard Edges, ZERO Progress Dashes */}
       <div className="relative z-20 max-w-7xl mx-auto w-full px-5 sm:px-8 md:px-12 pb-12 sm:pb-16 pt-28 flex flex-col md:flex-row md:items-end justify-between gap-6 text-white">
         <div className="max-w-xl space-y-2.5">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={current.id}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              className="space-y-2"
-            >
-              <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-[#F5DFA8] drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
-                FIELD PREPARATION · {current.tag}
-              </p>
-              <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.04] drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)]">
-                {current.headline}{' '}
-                <span className="italic font-normal text-[#F5DFA8]">{current.accent}.</span>
-              </h2>
-              <p className="text-xs sm:text-sm md:text-base text-[#EFF5F0]/90 leading-relaxed max-w-md drop-shadow-[0_2px_14px_rgba(0,0,0,0.8)]">
-                {current.caption}
-              </p>
-            </motion.div>
-          </AnimatePresence>
+          <motion.div
+            key={current.id}
+            initial={{ opacity: 0.35, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            className="space-y-2"
+          >
+            <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-[#F5DFA8] drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
+              FIELD PREPARATION · {current.tag}
+            </p>
+            <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.04] drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)]">
+              {current.headline}{' '}
+              <span className="italic font-normal text-[#F5DFA8]">{current.accent}.</span>
+            </h2>
+            <p className="text-xs sm:text-sm md:text-base text-[#EFF5F0]/90 leading-relaxed max-w-md drop-shadow-[0_2px_14px_rgba(0,0,0,0.8)]">
+              {current.caption}
+            </p>
+          </motion.div>
         </div>
 
         <div className="shrink-0">
